@@ -166,6 +166,7 @@ Skills are not MCP servers and not tools. MCP defines how an agent connects to e
 - [Domain Name Brainstormer](./domain-name-brainstormer/) - Generates creative domain name ideas and checks availability across multiple TLDs including .com, .io, .dev, and .ai extensions.
 - [Internal Comms](./internal-comms/) - Helps write internal communications including 3P updates, company newsletters, FAQs, status reports, and project updates using company-specific formats.
 - [Lead Research Assistant](./lead-research-assistant/) - Identifies and qualifies high-quality leads by analyzing your product, searching for target companies, and providing actionable outreach strategies.
+- [Synter Marketing Skills](https://github.com/Synter-Media-AI/marketing-skills) - Paid media skills for Claude Code covering cross-channel reporting, wasted-spend audits, conversion tracking checks, launch preflight, and creative refreshes across 30+ ad platforms via [Synter](https://synterai.com). *By [@Synter-Media-AI](https://github.com/Synter-Media-AI)*
 
 ### Communication & Writing
 
